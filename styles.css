@@ -8,7 +8,7 @@
 html{background:var(--bg);scroll-behavior:smooth;min-width:1920px}
 body{margin:0;min-width:1920px;background:var(--bg);color:var(--ink);font-family:'Formular','Arial',sans-serif;font-size:23px;font-weight:400;line-height:1.2;-webkit-font-smoothing:antialiased}
 button{font:inherit;cursor:pointer}
-.canvas{width:1920px;height:10145px;position:relative;margin:0 auto;background:var(--bg);overflow:hidden;isolation:isolate}
+.canvas{width:1920px;height:8893px;position:relative;margin:0 auto;background:var(--bg);overflow:hidden;isolation:isolate}
 .script{font-family:'TT Qurdisma Trial','TT_Qurdisma_Trial','Brush Script MT',cursive;font-weight:400;letter-spacing:-.02em;white-space:nowrap}
 .asset{display:block;object-fit:cover}
 .hero,.greeting,.guide,.prophecies,.final{position:absolute;left:0;width:1920px}
@@ -365,4 +365,11 @@ button{font:inherit;cursor:pointer}
 .footer__logo{position:absolute;right:40px;top:32px;display:block;width:175px;height:44px;object-fit:contain}
 @media (max-width:767px){
   .footer__logo{right:18px;top:19px;width:131px;height:33px}
+}
+
+/* Published 2027 greeting site: footer follows the prediction gallery.
+   The 1920px editorial canvas retains its original coordinates and is scaled as before. */
+.canvas>.footer{position:absolute;left:0;bottom:0;width:100%;height:108px;visibility:visible;opacity:1;z-index:10}
+@media (max-width:767px){
+  .canvas>.footer{position:relative;left:auto;bottom:auto;width:100%;height:82px;min-height:82px;flex:none;margin-top:0}
 }
