@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install image optimization dependency
-        run: python -m pip install --disable-pip-version-check pillow>=11,<13
+        run: python -m pip install --disable-pip-version-check 'pillow>=11,<13'
       - name: Optimize PNG images and HTML references
         run: python tools/optimize_assets.py
       - name: Verify published file references
